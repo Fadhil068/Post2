@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/linear"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/scrollView">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/gembiraloka1"
+                android:scaleType="centerCrop"
+                android:contentDescription="Gembiraloka"/>
+
+            <TextView
+                android:id="@+id/textView4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="10dp"
+                android:text="Gembiraloka Zoo"
+                android:textColor="#000"
+                android:textSize="30sp" />
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gembira Loka Zoo merupakan kebun binatang dan taman rekreasi yang berlokasi di Yogyakarta, menjadi salah satu destinasi wisata edukatif dan favorit keluarga. Berdiri sejak tahun 1956, kebun binatang ini menawarkan beragam koleksi satwa dari berbagai spesies, mulai dari mamalia, reptil, unggas, hingga primata, termasuk beberapa hewan langka. Selain menjadi tempat rekreasi, Gembira Loka juga aktif dalam program konservasi hewan, merawat satwa-satwa seperti harimau sumatera dan berbagai jenis burung langka dengan standar internasional. Dengan suasana yang asri dan beragam wahana menarik seperti perahu katamaran dan interaksi dengan satwa di petting zoo, kebun binatang ini menawarkan pengalaman liburan yang menyenangkan dan penuh pembelajaran."
+                android:textSize="18sp"
+                android:textColor="#000"
+                android:paddingBottom="10dp"
+                android:gravity="center"/>
+
+            <Button
+                android:id="@+id/Bagikan1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:text="Bagikan" />
+
+            <Button
+                android:id="@+id/Buka1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity=""
+                android:text="Buka" />
+
+
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:contentDescription="nasi kebuli"
+                android:scaleType="centerCrop"
+                android:src="@drawable/nasikebuli" />
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="10dp"
+                android:text="Resep Nasi Kebuli Favorit Keluarga"
+                android:textColor="#000"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/textView1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="10dp"
+                android:text="Nasi kebuli adalah hidangan nasi berbumbu kaya rempah yang populer di Indonesia, terutama di kalangan masyarakat Betawi keturunan Arab. Nama kebuli diyakini berasal dari kabuli palaw, hidangan sejenis pilaf dari Afghanistan, yang dibawa ke Nusantara melalui para pedagang Timur Tengah dan India. Cita rasa khasnya berasal dari perpaduan rempah-rempah yang kuat seperti kapulaga, cengkeh, kayu manis, dan ketumbar, yang dimasak bersama kaldu daging kambing atau ayam, serta susu atau santan. Tekstur nasi yang gurih dan creamy ini kemudian disajikan dengan potongan daging yang telah dimasak hingga empuk, lalu ditaburi kismis dan bawang goreng sebagai pelengkap. Hidangan ini seringkali menjadi sajian istimewa saat perayaan hari besar keagamaan atau acara khusus lainnya."
+                android:textColor="#000"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/Bagikan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:text="Bagikan" />
+
+            <Button
+                android:id="@+id/Buka"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:text="Buka" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/huawei"
+                android:scaleType="centerCrop"
+                android:contentDescription="hp"/>
+
+            <TextView
+                android:id="@+id/textView5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="10dp"
+                android:text="Huawei Pura 80"
+                android:textColor="#000"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/textView3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Huawei Pura 80 adalah ponsel kelas atas yang dirilis di Indonesia pada Oktober 2025, menonjolkan kemampuan kamera Ultra Chroma yang canggih untuk menghasilkan foto dan video berkualitas tinggi. Ponsel ini memiliki desain yang elegan dan mewah, serta dilengkapi fitur-fitur pintar berbasis AI. Layarnya menggunakan teknologi X-True Display dengan kecerahan tinggi dan refresh rate adaptif, sementara baterainya berkapasitas besar dengan dukungan teknologi SuperCharge. Pura 80 didukung oleh chipset Kirin 9010s dan sistem operasi HarmonyOS atau EMUI, menjadikannya pilihan menarik bagi pengguna yang menginginkan performa tangguh dan kemampuan fotografi"
+                android:textSize="18sp"
+                android:textColor="#000"
+                android:paddingBottom="10dp"
+                android:gravity="center"/>
+
+            <Button
+                android:id="@+id/Bagikan2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:text="Bagikan" />
+
+            <Button
+                android:id="@+id/Buka2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity=""
+                android:text="Buka" />
+
+            <Button
+                android:id="@+id/button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tombol Aksi di bawah" />
+
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
